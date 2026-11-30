@@ -30,10 +30,6 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 <img width="727" height="682" alt="Screenshot 2026-11-30 125136" src="https://github.com/user-attachments/assets/2bf2a282-0bc2-42c3-be4d-67d2ebca636e" />
 
 6. Verify the 3D model, generate the 2D orthographic views, and save the file. 
-   
-## INPUT
-
-
 ## OUTPUT
 <img width="720" height="672" alt="Screenshot 2026-11-30 125146" src="https://github.com/user-attachments/assets/ff7d7480-132c-406f-b1dd-3e5b7ec41c35" />
 
